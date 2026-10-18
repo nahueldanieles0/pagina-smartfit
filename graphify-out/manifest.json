@@ -1,0 +1,98 @@
+{
+  ".impeccable/critique/2026-10-17T21-56-43Z__index-html.md": {
+    "mtime": 1792274203.8030372,
+    "seen": 1792279938.9383852,
+    "ast_hash": "79adcc805fac879552cd45fae2d91594",
+    "semantic_hash": "79adcc805fac879552cd45fae2d91594"
+  },
+  ".impeccable/critique/2026-10-17T23-01-19Z__index-html.md": {
+    "mtime": 1792278079.1378722,
+    "seen": 1792279938.9383852,
+    "ast_hash": "c721d62ffa2e4e9646d54bd32ba6b9b5",
+    "semantic_hash": "c721d62ffa2e4e9646d54bd32ba6b9b5"
+  },
+  "PRODUCT.md": {
+    "mtime": 1792274511.262257,
+    "seen": 1792279938.9383852,
+    "ast_hash": "8f1e9d04d1659d66a703f6ed5b759a0a",
+    "semantic_hash": "8f1e9d04d1659d66a703f6ed5b759a0a"
+  },
+  "README.md": {
+    "mtime": 1792277002.8932548,
+    "seen": 1792279938.9383852,
+    "ast_hash": "40064ef868ea97394f2ebed7e2133e7b",
+    "semantic_hash": "40064ef868ea97394f2ebed7e2133e7b"
+  },
+  "index.html": {
+    "mtime": 1792276879.725395,
+    "seen": 1792279938.9383852,
+    "ast_hash": "b1ab1edfd87690dcd24350b65cff2ee8",
+    "semantic_hash": "b1ab1edfd87690dcd24350b65cff2ee8"
+  },
+  "img/app.webp": {
+    "mtime": 1792272044.4800234,
+    "seen": 1792279938.9383852,
+    "ast_hash": "151aa65f5239607117d7eb650c853b28",
+    "semantic_hash": "151aa65f5239607117d7eb650c853b28"
+  },
+  "img/cardio.webp": {
+    "mtime": 1792272042.9107382,
+    "seen": 1792279938.9383852,
+    "ast_hash": "fa8b05b71dbb191ae7467993d4e45a75",
+    "semantic_hash": "fa8b05b71dbb191ae7467993d4e45a75"
+  },
+  "img/coach.jpg": {
+    "mtime": 1792272044.836991,
+    "seen": 1792279938.9383852,
+    "ast_hash": "0f47e86358d016f7882c12c1b41b7c28",
+    "semantic_hash": "0f47e86358d016f7882c12c1b41b7c28"
+  },
+  "img/fitdance.webp": {
+    "mtime": 1792272042.6016636,
+    "seen": 1792279938.9383852,
+    "ast_hash": "7d9430da543a7a0eaa5c79e791c567e7",
+    "semantic_hash": "7d9430da543a7a0eaa5c79e791c567e7"
+  },
+  "img/hero-desktop.jpg": {
+    "mtime": 1792272044.2100546,
+    "seen": 1792279938.9383852,
+    "ast_hash": "190035a0192ab1ad4fc8a543bc005f37",
+    "semantic_hash": "190035a0192ab1ad4fc8a543bc005f37"
+  },
+  "img/hero-mobile.jpg": {
+    "mtime": 1792272043.8031197,
+    "seen": 1792279938.9383852,
+    "ast_hash": "1e942fd19f9ab7b476ca2f62b3198fce",
+    "semantic_hash": "1e942fd19f9ab7b476ca2f62b3198fce"
+  },
+  "img/musculacion.webp": {
+    "mtime": 1792272044.6066318,
+    "seen": 1792279938.9383852,
+    "ast_hash": "d501a602ccb141efbc2409bc6781db1f",
+    "semantic_hash": "d501a602ccb141efbc2409bc6781db1f"
+  },
+  "img/qrcode.png": {
+    "mtime": 1792272044.6543598,
+    "seen": 1792279938.9383852,
+    "ast_hash": "b8793a8ee484c6ddc68c3be916a43860",
+    "semantic_hash": "b8793a8ee484c6ddc68c3be916a43860"
+  },
+  "img/recepcion.webp": {
+    "mtime": 1792272044.3691826,
+    "seen": 1792279938.9383852,
+    "ast_hash": "64eb732745d3a7264d943384ba48d9f0",
+    "semantic_hash": "64eb732745d3a7264d943384ba48d9f0"
+  },
+  "img/smart-abs.webp": {
+    "mtime": 1792272043.0986507,
+    "seen": 1792279938.9383852,
+    "ast_hash": "94a6eba3df1e1eddc895c74b0b4d77a1",
+    "semantic_hash": "94a6eba3df1e1eddc895c74b0b4d77a1"
+  },
+  "img/smart-cross.webp": {
+    "mtime": 1792272042.437829,
+    "seen": 1792279938.9383852,
+    "ast_hash": "35d31110c6a9ca3980f69c0f8eec8436",
+    "semantic_hash": "35d31110c6a9ca3980f69c0f8eec8436"
+  }
+}

@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Fit | Encontrá la sede más cercana a vos</title>
+  <meta name="description" content="Entrená en Smart Fit. Planes desde $ 39.990/mes, clases grupales, equipamiento de primer nivel y sedes en todo el país.">
+  <meta name="theme-color" content="#ffd100">
+
+  <!-- Tipografía Poppins servida localmente (no depende de internet) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============================================================
+       HEADER / NAVEGACIÓN
+       El menú de celular funciona solo con CSS (checkbox), sin JS.
+       El checkbox está oculto pero sigue siendo enfocable, así el
+       menú se abre también con el teclado (Tab + Espacio).
+       ============================================================ -->
+  <header class="header">
+    <div class="contenedor header__inner">
+
+      <a href="#inicio" class="logo" aria-label="smartfit - Inicio">
+        <!-- Logo simple hecho con CSS + texto -->
+        <span class="logo__cuadro"></span>
+        <span class="logo__texto">smart<strong>fit</strong></span>
+      </a>
+
+      <!-- Checkbox oculto (pero enfocable) que abre/cierra el menú en celular.
+           La etiqueta es neutra a propósito: sin JS el texto no puede cambiar
+           a "Cerrar" cuando el menú está abierto. -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Menú de navegación">
+
+      <!-- Capa oscura detrás del panel: es otro <label> del mismo checkbox,
+           así tocar afuera cierra el menú. Va antes del <nav> para que el
+           panel quede dibujado por encima. -->
+      <label for="menu-toggle" class="menu-backdrop" aria-hidden="true"></label>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__lista">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#clases">Clases</a></li>
+          <li><a href="#app">Smart Fit App</a></li>
+          <li><a href="#coach">Coach</a></li>
+        </ul>
+      </nav>
+
+      <a href="#inscripcion" class="btn btn--amarillo header__cta">
+        <span class="cta--largo">¡Inscríbete ya!</span>
+        <span class="cta--corto">Inscríbete</span>
+      </a>
+
+      <!-- Botón hamburguesa: en PC está oculto -->
+      <label for="menu-toggle" class="hamburguesa">
+        <span></span><span></span><span></span>
+      </label>
+
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============================================================
+         HERO (banner) + BANDA DE TÍTULO
+         ============================================================ -->
+    <section class="hero" id="inicio">
+      <!-- El póster trae el botón "INSCRÍBETE YA" horneado: el link hace que sea
+           real, con el mismo texto visible y el mismo destino (los pasos de
+           inscripción). La oferta en texto está debajo: a 360 px la letra chica
+           del JPEG se renderiza a ~6 px y no se puede leer. -->
+      <a class="hero__link" href="#inscripcion" aria-label="Inscríbete ya">
+        <picture>
+          <source media="(max-width: 700px)" srcset="img/hero-mobile.jpg">
+          <img class="hero__img" src="img/hero-desktop.jpg"
+               width="1920" height="850" fetchpriority="high" alt="">
+        </picture>
+      </a>
+
+      <!-- Misma oferta, en texto real: legible, seleccionable y con la
+           letra chica que el póster no puede entregar en celular. -->
+      <div class="promo">
+        <div class="contenedor">
+          <p class="promo__linea">
+            <span class="promo__etiqueta">Día de la Madre</span>
+            1er mes a <strong>$ 10.000</strong> + inscripción gratis en planes Black y Fit.
+            <span class="promo__fecha">Del 15 al 18 de octubre.</span>
+          </p>
+          <p class="promo__legal">
+            El monto de la inscripción y la mensualidad puede variar según la sede y el plan elegido.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sedes">
+      <div class="contenedor sedes__inner">
+        <h1>Encontrá la sede más cercana a vos</h1>
+        <p>Más de 100 sedes en todo el país. Entrená donde quieras, cuando quieras.</p>
+        <a href="#planes" class="btn btn--amarillo">Conocé nuestros planes</a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PLANES
+         Lo que comparten los tres planes va en un solo bloque; cada
+         tarjeta muestra solo lo que la hace distinta.
+         ============================================================ -->
+    <section class="seccion planes" id="planes">
+      <div class="contenedor">
+
+        <header class="seccion__cabecera">
+          <h2>Elegí el plan de tu preferencia</h2>
+          <p>
+            Todos los planes te dan acceso a las áreas de entrenamiento, clases
+            grupales y la app. Lo único que cambia es a cuántas sedes podés entrar
+            y qué beneficios extra sumás.
+          </p>
+        </header>
+
+        <div class="planes__incluye">
+          <h3 class="planes__incluye-titulo">Todos los planes incluyen</h3>
+          <ul class="planes__incluye-lista">
+            <li>Área de peso libre, peso integrado y cardio</li>
+            <li>Clases grupales</li>
+            <li>Profesores de piso</li>
+            <li>Vestidores</li>
+            <li>Smart Fit App</li>
+          </ul>
+        </div>
+
+        <!-- Orden por nivel (Smart → Fit → Black), el mismo del footer:
+             de menor a mayor acceso, y el destacado cierra la fila. -->
+        <div class="planes__grid">
+
+          <!-- Plan Smart -->
+          <article class="card">
+            <h3 class="card__titulo">Plan <strong>Smart</strong></h3>
+            <p class="card__bajada">Entrená cuando quieras en una sola sede</p>
+
+            <p class="card__desde">DESDE</p>
+            <p class="card__precio">$ 46.990 <span class="card__mes">/mes</span></p>
+            <p class="card__promo">No entra en la promo</p>
+
+            <dl class="card__datos">
+              <div class="card__dato">
+                <dt>Permanencia</dt>
+                <dd>Ninguna</dd>
+              </div>
+              <div class="card__dato">
+                <dt>Inscripción</dt>
+                <dd>Según la sede</dd>
+              </div>
+              <div class="card__dato">
+                <dt>Total 1er año</dt>
+                <dd>Mes a mes</dd>
+              </div>
+            </dl>
+
+            <p class="card__lista-titulo">Exclusivo de este plan</p>
+            <ul class="card__lista">
+              <li>Acceso a una sola sede</li>
+              <li>Sin multas por darte de baja</li>
+            </ul>
+
+            <a href="#inscripcion" class="btn btn--amarillo btn--bloque card__cta">¡Inscríbete ya!</a>
+          </article>
+
+          <!-- Plan Fit -->
+          <article class="card">
+            <h3 class="card__titulo">Plan <strong>Fit</strong></h3>
+            <p class="card__bajada">Entrená todo lo que quieras en tu sede y pagá menos</p>
+
+            <p class="card__desde">DESDE</p>
+            <p class="card__precio">$ 39.990 <span class="card__mes">/mes</span></p>
+            <p class="card__promo">1er mes a <strong>$ 10.000</strong></p>
+
+            <dl class="card__datos">
+              <div class="card__dato">
+                <dt>Permanencia</dt>
+                <dd>12 meses</dd>
+              </div>
+              <div class="card__dato">
+                <dt>Inscripción</dt>
+                <dd>Gratis con la promo</dd>
+              </div>
+              <div class="card__dato">
+                <dt>Total 1er año</dt>
+                <dd>≈ $ 449.890</dd>
+              </div>
+            </dl>
+
+            <p class="card__lista-titulo">Exclusivo de este plan</p>
+            <ul class="card__lista">
+              <li>Acceso ilimitado a tu sede</li>
+              <li>Cambiá de sede una vez al mes</li>
+            </ul>
+
+            <a href="#inscripcion" class="btn btn--amarillo btn--bloque card__cta">¡Inscríbete ya!</a>
+          </article>
+
+          <!-- Plan Black (el destacado, cierra la fila) -->
+          <article class="card card--destacada">
+            <span class="card__etiqueta">Acceso a todas las sedes</span>
+            <h3 class="card__titulo">Plan <strong>Black</strong></h3>
+            <p class="card__bajada">Entrená en cualquiera de nuestras sedes en América Latina</p>
+
+            <p class="card__desde">DESDE</p>
+            <p class="card__precio">$ 55.990 <span class="card__mes">/mes</span></p>
+            <p class="card__promo">1er mes a <strong>$ 10.000</strong></p>
+
+            <dl class="card__datos">
+              <div class="card__dato">
+                <dt>Permanencia</dt>
+                <dd>12 meses</dd>
+              </div>
+              <div class="card__dato">
+                <dt>Inscripción</dt>
+                <dd>Gratis con la promo</dd>
+              </div>
+              <div class="card__dato">
+                <dt>Total 1er año</dt>
+                <dd>≈ $ 625.890</dd>
+              </div>
+            </dl>
+
+            <p class="card__lista-titulo">Exclusivo de este plan</p>
+            <ul class="card__lista">
+              <li>Todas las sedes del país y Latinoamérica</li>
+              <li>5 pases al mes para invitar</li>
+              <li>Sillones de masaje</li>
+            </ul>
+
+            <a href="#inscripcion" class="btn btn--amarillo btn--bloque card__cta">¡Inscríbete ya!</a>
+          </article>
+
+        </div>
+
+        <p class="planes__legal">
+          Los precios, los beneficios y las condiciones promocionales pueden variar
+          según la sede elegida.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         INSCRIPCIÓN
+         Destino real de los CTA de las tarjetas: qué pasa después de
+         elegir un plan. No hay formulario (no habría backend), así que
+         el bloque explica el circuito y repite la letra chica de la promo.
+         ============================================================ -->
+    <section class="seccion inscripcion" id="inscripcion">
+      <div class="contenedor">
+
+        <header class="inscripcion__cabecera">
+          <h2>Cómo inscribirte</h2>
+          <p>Tres pasos y ya estás entrenando. No se necesita reserva previa.</p>
+        </header>
+
+        <ol class="inscripcion__pasos">
+          <li class="paso">
+            <span class="paso__numero" aria-hidden="true">1</span>
+            <h3>Elegí tu plan</h3>
+            <p>Black, Fit o Smart. Los tres incluyen las áreas de entrenamiento, las
+               clases grupales y la app. Lo único que cambia es a cuántas sedes podés
+               entrar.</p>
+          </li>
+          <li class="paso">
+            <span class="paso__numero" aria-hidden="true">2</span>
+            <h3>Acercate a la sede</h3>
+            <p>Con tu DNI y el plan elegido, en recepción te inscriben en el momento.</p>
+          </li>
+          <li class="paso">
+            <span class="paso__numero" aria-hidden="true">3</span>
+            <h3>Activá tu acceso</h3>
+            <p>Descargá la Smart Fit App, escaneá el QR de la sede y empezá a entrenar.</p>
+          </li>
+        </ol>
+
+        <div class="inscripcion__promo">
+          <p><strong>Promo Día de la Madre:</strong> 1er mes a $ 10.000 + inscripción
+             gratis en planes Black y Fit, del 15 al 18 de octubre.</p>
+          <p class="inscripcion__nota">Los precios y las condiciones de cada plan están en
+             <a href="#planes">Planes</a>.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCIA / INSTALACIONES
+         ============================================================ -->
+    <section class="seccion experiencia">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2>Viví la Experiencia Smart Fit</h2>
+          <p>Tecnología de primer nivel y las mejores instalaciones.</p>
+        </header>
+
+        <div class="galeria">
+          <figure class="galeria__item">
+            <img src="img/recepcion.webp" width="300" height="210" loading="lazy"
+                 alt="Recepción de Smart Fit">
+            <figcaption>Recepción y atención al cliente</figcaption>
+          </figure>
+          <figure class="galeria__item">
+            <img src="img/cardio.webp" width="300" height="210" loading="lazy"
+                 alt="Sala de cardio">
+            <figcaption>Sala de cardio</figcaption>
+          </figure>
+          <figure class="galeria__item">
+            <img src="img/musculacion.webp" width="300" height="210" loading="lazy"
+                 alt="Zona de musculación">
+            <figcaption>Zona de musculación</figcaption>
+          </figure>
+        </div>
+
+        <div class="centrado">
+          <a href="#inscripcion" class="btn btn--negro">¡Inscríbete ya!</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CLASES GRUPALES
+         ============================================================ -->
+    <section class="seccion clases" id="clases">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <h2>Conocé nuestras clases exclusivas</h2>
+        </header>
+
+        <div class="clases__grid">
+
+          <article class="clase">
+            <div class="clase__img">
+              <img src="img/fitdance.webp" width="546" height="341" loading="lazy"
+                   alt="Clase de Fit Dance">
+            </div>
+            <h3>Fit Dance</h3>
+            <ul class="clase__datos">
+              <li><span>Duración</span><strong>45-60 minutos</strong></li>
+              <li><span>Intensidad</span><strong>Moderada - Alta</strong></li>
+            </ul>
+            <p>¿Buscás un entrenamiento que combine movimiento, diversión y quema de calorías?
+               FitDance fue creado exclusivamente para Smart Fit.</p>
+          </article>
+
+          <article class="clase">
+            <div class="clase__img">
+              <img src="img/smart-abs.webp" width="546" height="341" loading="lazy"
+                   alt="Clase de Smart Abs">
+            </div>
+            <h3>Smart Abs</h3>
+            <ul class="clase__datos">
+              <li><span>Duración</span><strong>30 minutos</strong></li>
+              <li><span>Intensidad</span><strong>Moderada - Alta</strong></li>
+            </ul>
+            <p>Perfecta para complementar tu entrenamiento y acelerar la definición de los músculos:
+               mejora la postura y previene dolores lumbares.</p>
+          </article>
+
+          <article class="clase">
+            <div class="clase__img">
+              <img src="img/smart-cross.webp" width="546" height="312" loading="lazy"
+                   alt="Clase de Smart Cross">
+            </div>
+            <h3>Smart Cross</h3>
+            <ul class="clase__datos">
+              <li><span>Duración</span><strong>30 minutos</strong></li>
+              <li><span>Intensidad</span><strong>Moderada - Alta</strong></li>
+            </ul>
+            <p>Entrenamiento funcional que busca trabajar el cuerpo completo, a diferencia de la
+               musculación que trabaja un grupo muscular a la vez.</p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SMART FIT APP
+         ============================================================ -->
+    <section class="seccion app" id="app">
+      <div class="contenedor app__inner">
+
+        <div class="app__texto">
+          <h2>Smart Fit App: una experiencia de entrenamiento completa</h2>
+          <p>
+            No importa si ya tenés experiencia o si recién estás comenzando a practicar
+            actividad física: al descargar gratis la aplicación Smart Fit obtenés el mejor
+            aliado para tu rutina de entrenamiento. Exclusivo para clientes.
+          </p>
+          <p class="app__mini">Escaneá el código para descargar gratis.</p>
+
+          <div class="app__acciones">
+            <img class="app__qr" src="img/qrcode.png" width="113" height="113" loading="lazy"
+                 alt="Código QR para descargar la app Smart Fit">
+            <div class="app__botones">
+              <a href="#app" class="btn btn--negro">Google Play</a>
+              <a href="#app" class="btn btn--negro">App Store</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="app__imagen">
+          <img src="img/app.webp" width="842" height="750" loading="lazy"
+               alt="Aplicación Smart Fit en el celular">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SMART FIT COACH
+         ============================================================ -->
+    <section class="seccion coach" id="coach">
+      <div class="contenedor coach__inner">
+
+        <div class="coach__imagen">
+          <img src="img/coach.jpg" width="640" height="280" loading="lazy"
+               alt="Smart Fit Coach">
+        </div>
+
+        <div class="coach__texto">
+          <h2>Smart Fit Coach</h2>
+          <p>
+            Resolvé tus dudas y personalizá tu entrenamiento y plan alimentario a través de
+            videollamadas periódicas con un profesor y/o nutricionista especializado.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="contenedor footer__inner">
+
+      <div class="footer__col footer__marca">
+        <a href="#inicio" class="logo logo--claro" aria-label="smartfit - Inicio">
+          <span class="logo__cuadro"></span>
+          <span class="logo__texto">smart<strong>fit</strong></span>
+        </a>
+        <p>Seguinos en nuestras redes</p>
+        <div class="redes" aria-hidden="true">
+          <span class="redes__icono">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5h1.65V4.6c-.29-.04-1.27-.12-2.4-.12-2.37 0-4 1.45-4 4.1v2.31H7.6V14h2.7v8h3.2z"/>
+            </svg>
+          </span>
+          <span class="redes__icono">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 7.6a4.4 4.4 0 1 0 0 8.8 4.4 4.4 0 0 0 0-8.8zm0 7.25a2.85 2.85 0 1 1 0-5.7 2.85 2.85 0 0 1 0 5.7z"/>
+              <path d="M16.6 6.2a1.03 1.03 0 1 0 0 2.06 1.03 1.03 0 0 0 0-2.06z"/>
+              <path d="M16.5 3.5h-9A4 4 0 0 0 3.5 7.5v9a4 4 0 0 0 4 4h9a4 4 0 0 0 4-4v-9a4 4 0 0 0-4-4zm2.5 13a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 16.5v-9A2.5 2.5 0 0 1 7.5 5h9A2.5 2.5 0 0 1 19 7.5v9z"/>
+            </svg>
+          </span>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3>Smart Fit</h3>
+        <ul>
+          <li class="footer__texto">Quiénes somos</li>
+          <li class="footer__texto">Trabajá con nosotros</li>
+          <li class="footer__texto">Espacio del cliente</li>
+          <li class="footer__texto">Quiero ser franquiciado</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Planes</h3>
+        <ul>
+          <li><a href="#planes">Plan Smart</a></li>
+          <li><a href="#planes">Plan Fit</a></li>
+          <li><a href="#planes">Plan Black</a></li>
+          <li><a href="#coach">Smart Fit Coach</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3>Nuestra Compañía</h3>
+        <ul>
+          <li class="footer__texto">Política de Privacidad</li>
+          <li class="footer__texto">Portal de Privacidad</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__legal">
+      <div class="contenedor">
+        <p>Trabajo práctico con fines educativos. Las marcas e imágenes pertenecen a Smart Fit y los enlaces son ilustrativos.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

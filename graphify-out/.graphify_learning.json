@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-10-18T01:24:12.718963+00:00",
+  "nodes": {
+    "_impeccable_critique_2026_10_17t23_01_19z__index_html_doc": {
+      "code_fingerprint": "8e0798cde8e73799b155e212556402119ff64f2279675eac494d77f985caba54",
+      "label": "Critique 2026-10-17T23:01:19Z of index.html (dual-agent)",
+      "last": "2026-10-18T00:38:05.457938+00:00",
+      "provenance": [
+        {
+          "date": "2026-10-18T00:38:05.457938+00:00",
+          "outcome": "useful",
+          "q": "¿Por qué index.html es el puente que conecta la auditoría con el producto, el header, las imágenes, los planes y el QR?"
+        }
+      ],
+      "score": 0.999260259,
+      "source_file": ".impeccable/critique/2026-10-17T23-01-19Z__index-html.md",
+      "status": "tentative",
+      "uses": 1
+    },
+    "index_app_section": {
+      "code_fingerprint": "dd648b6468985d34be43b169ceaee79f0679ecfa96baeb7e8e17be8d7e3eafc7",
+      "label": "Smart Fit App section (#app)",
+      "last": "2026-10-18T00:38:05.457938+00:00",
+      "provenance": [
+        {
+          "date": "2026-10-18T00:38:05.457938+00:00",
+          "outcome": "useful",
+          "q": "¿Por qué index.html es el puente que conecta la auditoría con el producto, el header, las imágenes, los planes y el QR?"
+        }
+      ],
+      "score": 0.999260259,
+      "source_file": "index.html",
+      "status": "tentative",
+      "uses": 1
+    },
+    "index_clases_section": {
+      "code_fingerprint": "dd648b6468985d34be43b169ceaee79f0679ecfa96baeb7e8e17be8d7e3eafc7",
+      "label": "Clases exclusivas section (#clases)",
+      "last": "2026-10-18T00:38:05.457938+00:00",
+      "provenance": [
+        {
+          "date": "2026-10-18T00:38:05.457938+00:00",
+          "outcome": "useful",
+          "q": "¿Por qué index.html es el puente que conecta la auditoría con el producto, el header, las imágenes, los planes y el QR?"
+        }
+      ],
+      "score": 0.999260259,
+      "source_file": "index.html",
+      "status": "tentative",
+      "uses": 1
+    },
+    "index_hero_section": {
+      "code_fingerprint": "dd648b6468985d34be43b169ceaee79f0679ecfa96baeb7e8e17be8d7e3eafc7",
+      "label": "Hero promo banner (#inicio)",
+      "last": "2026-10-18T00:38:05.457938+00:00",
+      "provenance": [
+        {
+          "date": "2026-10-18T00:38:05.457938+00:00",
+          "outcome": "useful",
+          "q": "¿Por qué index.html es el puente que conecta la auditoría con el producto, el header, las imágenes, los planes y el QR?"
+        }
+      ],
+      "score": 0.999260259,
+      "source_file": "index.html",
+      "status": "tentative",
+      "uses": 1
+    },
+    "index_page": {
+      "code_fingerprint": "dd648b6468985d34be43b169ceaee79f0679ecfa96baeb7e8e17be8d7e3eafc7",
+      "label": "index.html — Smart Fit landing page replica",
+      "last": "2026-10-18T00:38:05.457938+00:00",
+      "provenance": [
+        {
+          "date": "2026-10-18T00:38:05.457938+00:00",
+          "outcome": "useful",
+          "q": "¿Por qué index.html es el puente que conecta la auditoría con el producto, el header, las imágenes, los planes y el QR?"
+        }
+      ],
+      "score": 0.999260259,
+      "source_file": "index.html",
+      "status": "tentative",
+      "uses": 1
+    },
+    "index_planes_section": {
+      "code_fingerprint": "dd648b6468985d34be43b169ceaee79f0679ecfa96baeb7e8e17be8d7e3eafc7",
+      "label": "Pricing section planes (#planes)",
+      "last": "2026-10-18T00:38:05.457938+00:00",
+      "provenance": [
+        {
+          "date": "2026-10-18T00:38:05.457938+00:00",
+          "outcome": "useful",
+          "q": "¿Por qué index.html es el puente que conecta la auditoría con el producto, el header, las imágenes, los planes y el QR?"
+        }
+      ],
+      "score": 0.999260259,
+      "source_file": "index.html",
+      "status": "tentative",
+      "uses": 1
+    }
+  },
+  "version": 1
+}
